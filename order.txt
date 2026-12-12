@@ -1,0 +1,42 @@
+Phase 1: Foundations 
+Arrays & Hashing: (Hash maps / Hash sets)
+Frequency counting, lookups, duplicates, anagrams, two-sum style problems.
+Two Pointers:
+Opposite ends, same direction, sorted arrays, palindromes, pair sums.
+Sliding Window:
+Fixed and variable size windows on arrays/strings (longest substring, subarray sums).
+Stack:
+Valid parentheses, monotonic stack, next greater element.\
+
+
+Phase 2: Core Data Structures & Search
+Binary Search:
+Classic binary search + “binary search on the answer”.
+Linked Lists:
+Reversal, fast & slow pointers, cycle detection, merging.
+Trees (Binary Trees + BST):
+DFS (pre/in/post order), BFS (level order), recursion practice.
+
+
+Phase 3: Advanced Structures & Graphs (4–6 weeks)
+Heap / Priority Queue:
+Top-K problems, kth largest, etc.
+Backtracking:
+Subsets, permutations, combinations (builds on tree recursion).
+Graphs:
+BFS, DFS, connected components, cycle detection, topological sort (Number of Islands, Course Schedule style).
+Tries: (optional but useful)
+Prefix problems:
+
+
+Phase 4: Optimization (Harder – 5–8 weeks)
+1-D Dynamic Programming
+Climbing stairs, house robber, Fibonacci-style, unbounded knapsack.
+2-D Dynamic Programming
+Grid paths, LCS, edit distance, knapsack variants.
+Greedy + Intervals
+Activity selection, merge intervals, jump game, etc.
+
+
+phase 5:Hard and difficult
+Advanced Graphs + Bit Manipulation + Math (later)
